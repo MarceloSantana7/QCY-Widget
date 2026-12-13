@@ -4,7 +4,7 @@
 
 **O controle do seu QCY MeloBuds Pro, direto no Windows 11.**
 
-Troque o cancelamento de ruído, veja a bateria e controle a música sem pegar o celular.
+Troque o cancelamento de ruído e veja a bateria sem pegar o celular. Controle a música e o volume sem trocar de janela.
 
 [![Baixar](https://img.shields.io/badge/Baixar-instalador-0A84FF?style=for-the-badge)](../../releases/latest)
 
